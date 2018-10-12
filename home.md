@@ -13,8 +13,7 @@ The petstore swagger UI creator [3] can be used to show all available REST API c
 
 The full API documentation is available on the mundialis testing environment here: [API Docs](https://actinia.mundialis.de/api_docs/)
 
-Links:
-
+## Links:
 [1]	https://www.openapis.org/
 
 [2]	https://swagger.io
