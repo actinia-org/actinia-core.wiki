@@ -15,5 +15,7 @@ The full API documentation is available on the mundialis testing environment her
 
 Footnotes
 [1]	https://www.openapis.org/
+
 [2]	https://swagger.io
+
 [3]	https://petstore.swagger.io
