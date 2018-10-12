@@ -5,4 +5,15 @@ It provides a REST API to e.g. process satellite images, time series of satellit
 
 The REST interface allows to access, manage and manipulate the GRASS GIS database via HTTP GET,PUT,POST and DELETE requests and to process raster, vector and time series data located in a persistent GRASS GIS database. Actinia allows the processing of cloud based data, for example all Landsat 4-8 scenes as well as all Sentinel2A scenes in an ephemeral databases. The computational results of ephemeral processing are available via object storage as GeoTIFF files.
 
+
+# Actinia REST API documentation
+Actinia is fully documented using the OpenAPI standard [1], better known as swagger [2]. The JSON definition of the API can be accessed [here](https://actinia.mundialis.de/latest/swagger.json):
+
+The petstore swagger UI creator [3] can be used to show all available REST API calls and all response models in a convenient way.
+
 The full API documentation is available on the mundialis testing environment here: [API Docs](https://actinia.mundialis.de/api_docs/)
+
+Footnotes
+[1]	https://www.openapis.org/
+[2]	https://swagger.io
+[3]	https://petstore.swagger.io
