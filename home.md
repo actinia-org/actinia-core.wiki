@@ -1,4 +1,4 @@
-# Actinia   The GRASS GIS REST API
+# Actinia - The GRASS GIS REST API
 Actinia is an open source REST API for scalable, distributed, high performance processing of geographical data that uses GRASS GIS for computational tasks.
 
 It provides a REST API to e.g. process satellite images, time series of satellite images, arbitrary raster data with geographical relations and vector data.
@@ -7,11 +7,10 @@ The REST interface allows to access, manage and manipulate the GRASS GIS databas
 
 
 ## Actinia REST API documentation
-Actinia is fully documented using the OpenAPI standard [1], better known as swagger [2]. The JSON definition of the API can be accessed [here](https://actinia.mundialis.de/latest/swagger.json):
+Actinia is fully documented using the OpenAPI standard [1], better known as swagger [2]. The full API documentation is available on the mundialis testing environment here: [API Docs](https://actinia.mundialis.de/api_docs/).
 
+The JSON definition of the API can be accessed [here](https://actinia.mundialis.de/latest/swagger.json).
 The petstore swagger UI creator [3] can be used to show all available REST API calls and all response models in a convenient way.
-
-The full API documentation is available on the mundialis testing environment here: [API Docs](https://actinia.mundialis.de/api_docs/)
 
 ## Links:
 [1]	https://www.openapis.org/
