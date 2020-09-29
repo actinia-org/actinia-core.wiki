@@ -12,6 +12,8 @@ Actinia is fully documented using the OpenAPI standard [1], better known as swag
 The JSON definition of the API can be accessed [here](https://actinia.mundialis.de/latest/swagger.json).
 The petstore swagger UI creator [3] can be used to show all available REST API calls and all response models in a convenient way.
 
+For the releases and changelog, see https://github.com/mundialis/actinia_core/releases
+
 ## Links:
 [1]	https://www.openapis.org/
 
