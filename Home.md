@@ -43,6 +43,10 @@ For the releases and changelog, see https://github.com/mundialis/actinia_core/re
 - _Actinia: Cloud based geoprocessing_ (presentation). Neteler, M., Gebbert, S., Tawalika, C., Bettge, A., Benelcadi, H., Löw, F., Adams, T., Paulsen, H.
     - Big Data from Space (BiDS'19) - Turning Data into Insights. 19-21 Feb 2019, Munich, Germany
 
+2018:
+- _Actinia Open Source – geoprocessing in the cloud_ (presentation), Adams, T.
+    - FOSS4G 2018, Aug. 2018, Dar es Salaam, Tanzania
+
 2017:
 - _Processing and spatial analysis of multi-temporal remote sensing data_ (presentation), M. Neteler, C. Tawalika, T. Adams, H. Paulsen
    - Feld-Phänotypisierung - Merkmale von oben messen, 27. - 29. Juni 2017
