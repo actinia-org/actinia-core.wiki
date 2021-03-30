@@ -21,6 +21,32 @@ The petstore swagger UI creator [3] can be used to show all available REST API c
 
 For the releases and changelog, see https://github.com/mundialis/actinia_core/releases
 
+## actinia presentations and workshops
+
+2021:
+- _actinia: geoprocessamento nel cloud_ (workshop), Neteler, M., supported by Delucchi, L.
+    - Corsi GEAM e GFOSS 2020-2021, Italy, March 12, 2021, 2:30-6:30 p.m., online
+
+2020:
+- _Geoprocessing in the cloud with actinia_ (presentation), Neteler, M.
+    - DOI Open Source Geospatial Meeting, USA, October 29, 2020 7:00-8:00 p.m., online
+
+2019:
+- _Die Open Source Geoprozessierungsplattform actinia_ (presentation). Neteler, M.
+    - Neue Perspektiven der Erdbeobachtung, 2. Symposium zur angewandten Satellitenerdbeobachtung, 12.-13. Nov. 2019, Köln, Germany
+- _GRASS GIS in the cloud: actinia geoprocessing_ (presentation). Tawalika, C., Neteler, M.
+    - FOSS4G 2019, Aug. 2019, Bucharest, Romania
+- _Cloud based processing of geo and Earth observation data_ (workshop), Neteler, M.
+    - GeoSTAT 2019, Sep 2019, Münster, Germany
+- _Actinia: Cloud based geoprocessing_ (presentation). Neteler, M., Gebbert, S., Tawalika, C., Bettge, A., Benelcadi, H., Löw, F., Adams, T., Paulsen, H.
+    - Big Data from Space (BiDS'19) - Turning Data into Insights. 19-21 Feb 2019, Munich, Germany
+
+2017:
+- _Processing and spatial analysis of multi-temporal remote sensing data_ (presentation), M. Neteler, C. Tawalika, T. Adams, H. Paulsen
+   - Feld-Phänotypisierung - Merkmale von oben messen, 27. - 29. Juni 2017
+- _actinia – API zur Prozessierung von Copernicus-Daten_ (presentation), T. Adams.
+   - GeoIT round table, June 2017
+
 ## Links:
 [1]	https://www.openapis.org/
 
