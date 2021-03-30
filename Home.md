@@ -25,7 +25,7 @@ For the releases and changelog, see https://github.com/mundialis/actinia_core/re
 
 2021:
 - _actinia: geoprocessamento nel cloud_ (workshop), Neteler, M., supported by Delucchi, L.
-    - Corsi GEAM e GFOSS 2020-2021, Italy, March 12, 2021, 2:30-6:30 p.m., online
+    - Corsi GEAM e GFOSS 2020-2021, Italy, March 12, 2021, 2:30-6:30 p.m., online, [material](https://apps.mundialis.de/workshops/actinia2021/)
 
 2020:
 - _Geoprocessing in the cloud with actinia_ (presentation), Neteler, M.
