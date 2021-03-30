@@ -31,7 +31,7 @@ For the releases and changelog, see https://github.com/mundialis/actinia_core/re
 - _Geoprocessing in the cloud with actinia_ (presentation), Neteler, M.
     - DOI Open Source Geospatial Meeting, USA, October 29, 2020 7:00-8:00 p.m., online
 - _actinia: geoprocessing in the cloud_ (presentation), Neteler, M.
-    - FOSDEM 2020 Feb. 2020
+    - FOSDEM 2020 Feb. 2020, [video](https://archive.fosdem.org/2020/schedule/event/actinia_geoprocessing_in_the_cloud/)
 
 2019:
 - _Die Open Source Geoprozessierungsplattform actinia_ (presentation). Neteler, M.
