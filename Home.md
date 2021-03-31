@@ -37,11 +37,11 @@ For the releases and changelog, see https://github.com/mundialis/actinia_core/re
 - _Die Open Source Geoprozessierungsplattform actinia_ (presentation). Neteler, M.
     - Neue Perspektiven der Erdbeobachtung, 2. Symposium zur angewandten Satellitenerdbeobachtung, 12.-13. Nov. 2019, Köln, Germany
 - _GRASS GIS in the cloud: actinia geoprocessing_ (presentation). Tawalika, C., Neteler, M.
-    - FOSS4G 2019, Aug. 2019, Bucharest, Romania
+    - FOSS4G 2019, Aug. 2019, Bucharest, Romania ([slides](https://mundialis.github.io/foss4g2019/) and [video](https://media.ccc.de/v/bucharest-229-grass-gis-in-the-cloud-actinia-geoprocessing))
 - _Cloud based processing of geo and Earth observation data_ (workshop), Neteler, M.
     - GeoSTAT 2019, Sep 2019, Münster, Germany
 - _Actinia: Cloud based geoprocessing_ (presentation). Neteler, M., Gebbert, S., Tawalika, C., Bettge, A., Benelcadi, H., Löw, F., Adams, T., Paulsen, H.
-    - Big Data from Space (BiDS'19) - Turning Data into Insights. 19-21 Feb 2019, Munich, Germany
+    - Big Data from Space (BiDS'19) - Turning Data into Insights. 19-21 Feb 2019, Munich, Germany ([paper](https://zenodo.org/record/2631917)
 
 2018:
 - _Actinia Open Source – geoprocessing in the cloud_ (presentation), Adams, T.
