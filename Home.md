@@ -39,8 +39,16 @@ Here a short attempt to illustrate some differences:
 
 
 ## Actinia deployment
+Actinia requires a running redis database, which can be easily deployed together with actinia. For a quick and straightforward deployment, navigate to the `actinia_core/docker` directory and run 
+```
+docker-compose -f docker-compose.yml build  # you can also specify the desired actinia version in the docker-compose.yml
 
-See https://github.com/mundialis/actinia_core/tree/main/docker#readme
+docker-compose -f docker-compose.yml up 
+# or in detached mode:
+docker-compose -f docker-compose.yml up -d
+```
+
+For more information see https://github.com/mundialis/actinia_core/tree/main/docker#readme
 
 ## actinia presentations and workshops
 
