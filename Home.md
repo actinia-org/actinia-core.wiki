@@ -38,7 +38,9 @@ Here a short attempt to illustrate some differences:
     - optionally: own process chains based on Python, C, etc. commands
 
 
+## Actinia deployment
 
+See https://github.com/mundialis/actinia_core/tree/main/docker#readme
 
 ## actinia presentations and workshops
 
