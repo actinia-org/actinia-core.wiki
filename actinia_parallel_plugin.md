@@ -175,3 +175,6 @@ Sample "actinia-gdi" response
 	"time_started": "Wed, 04 Aug 2021 08:08:46 GMT"
 }
 ```
+unsorted further ideas 
+* create new plugin and new endpoint
+* main process chain must be able to communicate with the parallel processes --> use rabbitMQ/redis queue?
