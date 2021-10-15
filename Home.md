@@ -9,9 +9,13 @@ The REST interface allows to access, manage and manipulate the GRASS GIS databas
 
 Actinia is a beautiful sea creature and a genus of sea anemones in the family Actiniidae (see https://en.wikipedia.org/wiki/Actinia). While the sea creature is filtering the sea water, the [actinia geoprocessing platform](https://actinia.mundialis.de/) filters in large data oceans.
 
-## Tutorial
+## Tutorials
 
-See "A gentle introduction to actinia", https://neteler.gitlab.io/actinia-introduction/
+a) "A gentle introduction to actinia", https://neteler.gitlab.io/actinia-introduction/ (author: Markus Neteler, mundialis GmbH & Co. KG, Bonn):
+- This workshop introduces actinia and has a more detailed chapter about ace - the actinia command execution.
+
+b) "A gentle introduction to actinia", https://mmacata.github.io/actinia-introduction/ (authors: Markus Neteler, Carmen Tawalika, Anika Weinmann, Guido Riembauer, mundialis GmbH & Co. KG, Bonn):
+- This workshop focuses more on the "bare" HTTP API from actinia and extended excercises. It is a fork of https://neteler.gitlab.io/actinia-introduction. 
 
 ## How to contribute
 
