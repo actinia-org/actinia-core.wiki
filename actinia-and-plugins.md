@@ -8,3 +8,6 @@ Current plugins:
 - https://github.com/mundialis/actinia_statistic_plugin
 - https://github.com/mundialis/actinia-stac-plugin
 
+
+The plugins require some modules from actinia_core. For an overview, see here:
+https://github.com/mundialis/actinia_core/blob/main/src/actinia_core/README.md
