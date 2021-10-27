@@ -36,10 +36,13 @@ Compared to the [OpenEO API](https://openeo.org/documentation/1.0/developers/api
 Here a short attempt to illustrate some differences:
 
 - actinia offerings (overview of [actinia API](https://redocly.github.io/redoc/?url=https://actinia.mundialis.de/latest/swagger.json)):
-    - [openEO compliant](https://openeo.mundialis.de/api/v1.0/) functionality for raster, vector, time series processing, and more
-    - in addition to openEO: access to 500+ GRASS GIS modules via [/grassmodules](https://redocly.github.io/redoc/?url=https://actinia.mundialis.de/api/v1/swagger.json#tag/Module-Management/paths/~1grassmodules/get) endpoint:
-    - full list: https://actinia.mundialis.de/api/v1/grassmodules (user: `demouser`, password: `gu3st!pa55w0rd`) which corresponds to the [full GRASS GIS command list](https://grass.osgeo.org/grass-stable/manuals/full_index.html) plus some selected addons (Sentinel related and more).
+    - in addition to openEO: access to 500+ GRASS GIS modules via [/grass_modules](https://redocly.github.io/redoc/?url=https://actinia.mundialis.de/api/v1/swagger.json#tag/Module-Management/paths/~1grassmodules/get) endpoint:
+        - list of allowed modules for a user: https://actinia.mundialis.de/api/v1/grass_modules (user: `demouser`, password: `gu3st!pa55w0rd`). Possible is [full GRASS GIS command list](https://grass.osgeo.org/grass-stable/manuals/full_index.html) plus some selected addons (Sentinel related and more).
     - optionally: own process chains based on Python, C, etc. commands
+
+- openeo-grassgis-driver offerings
+    - [openEO compliant](https://openeo.mundialis.de/api/v1.0/) functionality for raster, vector, time series processing, and more
+    - if the openEO use cases fit and are sufficient (mainly processing and analysis of earth observation data) and if the concept of data cubes fits well to the data to be processed, then using the openEO API would be a better approach because of interchangeability.
 
 
 ## Actinia deployment
