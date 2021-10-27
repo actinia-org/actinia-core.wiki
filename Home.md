@@ -54,6 +54,8 @@ docker-compose -f docker-compose.yml up -d
 
 For more information see https://github.com/mundialis/actinia_core/tree/main/docker#readme
 
+Actinia can also be installed in kubernetes or openshift via a helm chart: https://github.com/mundialis/helm-charts/tree/main/charts/actinia
+
 ## actinia presentations and workshops
 
 2021:
