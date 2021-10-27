@@ -29,6 +29,16 @@ The petstore swagger UI creator [3] can be used to show all available REST API c
 
 For the releases and changelog, see https://github.com/mundialis/actinia_core/releases
 
+## Actinia and GRASS GIS Addons
+In general, all GRASS GIS modules and addons (official and self-developed) can be used in actinia. 
+Some certain modules provide dedicated functionality for actinia itself:
+
+- https://github.com/mundialis/ace (Command line client for actinia API, executable from a GRASS GIS session)
+- https://github.com/mundialis/importer (wrapper to import data inside a process chain, see ["Import and Export"](https://actinia.mundialis.de/tutorial/tutorial_process_chain.html) )
+- https://github.com/mundialis/exporter (wrapper to export data inside a process chain, see ["Import and Export"](https://actinia.mundialis.de/tutorial/tutorial_process_chain.html) )
+
+
+
 ## Actinia and openEO
 
 Compared to the [OpenEO API](https://openeo.org/documentation/1.0/developers/api/reference.html) actinia targets a broader range of applications as it includes the entire range of GRASS GIS functionality and more which isn't reflected in the openEO API.
