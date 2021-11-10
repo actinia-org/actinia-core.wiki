@@ -1,6 +1,8 @@
 # ideas for a plugin for parallel processing chain organization and execution
 actinia should be able to receive a list of PCs and execute them in parallel, e.g. to perform the same processing chain for different regions, or execute independent PCs at the same time
 
+Main part is the jobs array. It is an array of objects with each object containing a "normal" process chain with `list` and `version` and additionally the attribute `parallel`. The value of `parallel` can either be `true` or `false`. The jobs array is read sequentially and will execute jobs in parallel if possible until an object is `"parallel": "false"`. There it waits for the parallel jobs above and proceeds when all of them are finished. If after that multiple jobs with `"parallel": "true"` are following, they will be executed in parallel again.
+ 
 
 Sample process chain list
 ```
