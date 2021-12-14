@@ -1,4 +1,4 @@
-# Concept for Parallel Processing
+# Overview of Parallel Processing
 
 Abbreviations:
 * PC: process chain (for actinia)
