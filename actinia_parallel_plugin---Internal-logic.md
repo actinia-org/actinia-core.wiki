@@ -1,2 +1,129 @@
-# ideas for a plugin for parallel processing chain organization and execution
-actinia should be able to receive a list of PCs and execute them in parallel, e.g. to perform the same processing chain for different regions, or execute independent PCs at the same time
+# Concept for Parallel Processing
+
+Abbreviations:
+* PC: process chain (for actinia)
+
+
+## Existing Approaches
+#### actinia-gdi, project specific
+  * Parallelization via different actinia-core instances
+  * Parallel steps are defined in a batch PC and send to actinia-gdi
+  * actinia-gdi takes care of forwarding partial steps to actinia-core
+  * actinia-gdi starts jobs in parallel or waits for partial results, as defined in the PC
+  * Advantage: Resources of the workers don't matter, because jobs are enqueueud
+#### Certain GRASS GIS Addons
+  * Parallelization within GRASS GIS modules in one actinia instance
+  * A complete PC is sent to actinia-core
+  * If single modules support it, processing inside is runs in parallel. Module is only finished when all parallel steps are done, then proceeding with next module
+#### actinia-algebra
+  * https://github.com/mundialis/actinia_core/blob/main/scripts/actinia-algebra
+  * Shell script to run multiple jobs in parallel and merge results at the end
+  * merged mapsets are not deleted, only copied
+
+
+## Overview samle process (global classification)
+1. tiling globally
+2. calculation parallel
+3. classification model global
+4. calculation parallel
+5. merge globally
+
+
+## Possible ways to parallelize
+
+### from the workflow point of view
+* many actinias
+* within GRASS GIS
+
+### from the processing point of view
+1. spatial (tiling)
+2. temporally
+3. Parallel calculation of independent jobs
+
+### Combined
+* __A*. Spatial (tiling) parallel in actinia__.
+  * For some steps easily possible, e.g. NDVI, since simple calculation is performed.
+  * For other steps, there may be hard boundaries. Possible solutions:
+    * tiny overlap
+    * Tiling with natural_tiles -> but could take too long worldwide
+* __B*. Temporally parallel in GRASS GIS__
+  * possible for many t-modules without danger
+* A*. calculate independent jobs in parallel
+* B*. impossible for some steps, e.g. global model for classification
+
+A*: actinia must know about it
+B*: actinia treats it as single job
+
+
+
+
+
+# Concept with actinia-gdi and SLURM in HPC
+
+Compenents:
+* actnia-gdi (jobmanager)
+* SLURM
+* actinia-core (compute node)
+
+## "from outside" -> actinia-gdi
+* actinia-gdi as working title
+* "from outside" a batch PC is formulated (or a PC template is used)
+
+#### batch PC
+describes,
+  * what to calculate
+  * which intermediate steps can run in parallel (independent jobs)
+  * which intermediate steps have to be waited for
+  * where to tile (spatially parallel)
+  * and which steps can be calculated as parallel tiles
+* TODO: structure of batch PC:
+  * extension of current actinia batch PC
+    * enable cross-actinia processing
+    * infinite recursion of parallelization potentially possible!?
+    * intermediate steps - mapsets merge
+  * openEO process graph ?
+  * OGC API processes ?
+
+#### actinia-gdi
+* PC is sent to actinia-gdi
+* actinia-gdi
+  * identifies the necessary single steps from batch PC
+  * recognizes which single steps can run in parallel
+  * monitors whether steps previously required for a single step have already been successful
+  * recognizes a tiling step and executes the steps, which should run spatially parallel, in a parallel loop
+    * mapset name must be unique (initially only persistent possible)
+  * TODO: merge always after tiling loop? Or enable more control? (Needs to be defined in PC design)
+    * detects a mapset merge step and merges all mapsets, which were previously spatially tiled.
+    * delete the merged mapsets
+* TODO: can this also work for ephemeral processing?
+  * actinia-gdi would have to calculate everything persistently, export anyway and delete the rest.
+  * Also in the persistent case the intermediate results have to be deleted
+
+## actinia-gdi -> SLURM
+* actinia-gdi (e.g. in openshift) communicates via REST with SLURM https://slurm.schedmd.com/rest.html
+* intermediate steps are sent as single job to SLURM
+  * sending parallel jobs at the same time
+  * waiting for partial results for dependent jobs
+
+## SLURM -> compute actinia
+* SLURM communicates via shell script with compute nodes
+* we assume that necessary input/output data/folders are mounted in all nodes
+
+Possibility 1:
+* Via script start container with service (actinia) and send PC via HTTP
+* In script not allowed to start service and then end script (SLURM would lose overview of running processes)
+* Polling in script would be necessary
+* After ending the processing the script would have to shut down the container again
+* => Service feels wrong in this environment
+
+Possibility 2:
+* Via script start container with GRASS GIS and execute GRASS GIS script
+* GRASS GIS script (compared to single GRASS GIS commands) is necessary, because also several commands can be a logical single step
+* TODO: should it be a GRASS GIS or an actinia container?
+  * how much functionality of actinia is needed here?
+  * User permissions
+  * Resource management
+  * redis job status
+
+TODO:
+* Think about possible reprojection issues...
