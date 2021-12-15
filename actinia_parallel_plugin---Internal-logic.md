@@ -124,11 +124,14 @@ Possibility 1:
 * => Service feels wrong in this environment
 
 Possibility 2:
-* Via script start container with GRASS GIS and execute GRASS GIS script
+* Via script start container with GRASS GIS and execute command
+* command needs to include a GRASS GIS script or actinia process chain
 * GRASS GIS script (compared to single GRASS GIS commands) is necessary, because also several commands can be a logical single step
-* TODO: should it be a GRASS GIS or an actinia container?
-  * how much functionality of actinia is needed here?
+* actinia container is needed instead of plain GRASS GIS container
+  * which / how much functionality of actinia is needed here?
   * User permissions
   * Resource management
   * redis job status
+  * ...
+* This command should allow to communicate with actinia the same way as an HTTP request would do
 
