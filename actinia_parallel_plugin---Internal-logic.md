@@ -68,6 +68,8 @@ Compenents:
 ## "from outside" -> actinia-gdi
 * actinia-gdi as working title
 * "from outside" a batch PC is formulated (or a PC template is used)
+* Reprojection challenges?
+  * Prototype: first only all in one location, input data will be reprojected during import
 
 #### batch PC
 describes,
@@ -82,7 +84,11 @@ describes,
     * infinite recursion of parallelization potentially possible!?
     * intermediate steps - mapsets merge
   * openEO process graph ?
+    * no - this structure is too limited for all GRASS GIS functionality
+      * it is very close related to raster data cubes while GRASS GIS has more different data types
+      * it allows only one output per process, in the overall job and also within a process graph as input for another process. This is also too limited to fully support all GRASS GIS functionality 
   * OGC API processes ?
+    * TODO: gain knowledge
 
 #### actinia-gdi
 * PC is sent to actinia-gdi
@@ -95,9 +101,10 @@ describes,
   * TODO: merge always after tiling loop? Or enable more control? (Needs to be defined in PC design)
     * detects a mapset merge step and merges all mapsets, which were previously spatially tiled.
     * delete the merged mapsets
-* TODO: can this also work for ephemeral processing?
+* Can this also work for ephemeral processing?
   * actinia-gdi would have to calculate everything persistently, export anyway and delete the rest.
   * Also in the persistent case the intermediate results have to be deleted
+  * Prototype: first only for persistent processing
 
 ## actinia-gdi -> SLURM
 * actinia-gdi (e.g. in openshift) communicates via REST with SLURM https://slurm.schedmd.com/rest.html
@@ -125,5 +132,3 @@ Possibility 2:
   * Resource management
   * redis job status
 
-TODO:
-* Think about possible reprojection issues...
