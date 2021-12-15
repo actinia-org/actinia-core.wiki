@@ -60,15 +60,15 @@ B*: actinia treats it as single job
 
 # Concept with actinia-gdi and SLURM in HPC
 
-Compenents:
-* actnia-gdi (jobmanager)
-* SLURM
+Components:
+* actinia-gdi (jobmanager, https://github.com/mundialis/actinia-gdi)
+* SLURM (workload manager, https://slurm.schedmd.com/)
 * actinia-core (compute node)
 
 ## "from outside" -> actinia-gdi
 * actinia-gdi as working title
 * "from outside" a batch PC is formulated (or a PC template is used)
-* Reprojection challenges?
+* Geospatial data reprojection challenges?
   * Prototype: first only all in one location, input data will be reprojected during import
 
 #### batch PC
