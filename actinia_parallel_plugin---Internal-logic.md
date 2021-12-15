@@ -83,6 +83,7 @@ describes,
     * enable cross-actinia processing
     * infinite recursion of parallelization potentially possible!?
     * intermediate steps - mapsets merge
+    * possible draft see bottom of page
   * openEO process graph ?
     * no - this structure is too limited for all GRASS GIS functionality
       * it is very close related to raster data cubes while GRASS GIS has more different data types
@@ -135,3 +136,128 @@ Possibility 2:
   * ...
 * This command should allow to communicate with actinia the same way as an HTTP request would do
 
+
+```json
+
+{
+  "processing_host": "http://actinia-core-docker:8088/",
+  "processing_platform_name": "example_name",
+  "jobs": [
+    {
+      "list": [
+        {
+          "module": "stac_importer",
+          "inputs":[
+            {"param": "param1", "value": "value1"}
+          ]
+        }
+      ],
+      "parallel": "false",
+      "version": "1"
+    },
+    {
+      "list": [
+        {
+          "module": "actinia_tiling",
+          "comment": "All jobs executed in parallel loop for each tile",
+          "inputs":[
+            // With this approach, also area size would be possible
+            // {"param": "size", "value": "10000"},
+            {"param": "num_tiles", "value": "10000"},
+            // mapset merger automatically done in the end?
+            {"param": "output", "value": "merged"}
+          ],
+          "jobs": [
+            {
+              "list": [
+                {
+                  "module": "g.region",
+                  "inputs":[
+                    {"param": "x", "value": "{{ tile_id }}"}
+                  ]
+                },
+                {
+                  "module": "r.mask",
+                  "inputs":[
+                    {"param": "x", "value": "y"}
+                  ]
+                }
+              ],
+              "parallel": "false"
+            },
+            {
+              "list": [
+                {
+                  "module": "r.mapcalc",
+                  "inputs":[
+                    {"param": "x", "value": "ndvi"}
+                  ]
+                }
+              ],
+              "parallel": "true"
+            },
+            {
+              "list": [
+                {
+                  "module": "r.mapcalc",
+                  "inputs":[
+                    {"param": "x", "value": "ndwi"}
+                  ]
+                }
+              ],
+              "parallel": "true"
+            },
+            {
+              "list": [
+                {
+                  "module": "mapset.merge",
+                  "inputs":[
+                    {"param": "maps", "value": "ndvi,ndwi"}
+                  ]
+                }
+              ],
+              "parallel": "false"
+            },
+            {
+              "list": [
+                {
+                  "module": "t.aggregate",
+                  "inputs":[
+                    {"param": "x", "value": "red_nir,green_red"}
+                  ]
+                }
+              ],
+              "parallel": "true"
+            },
+            {
+              "list": [
+                {
+                  "module": "t.aggregate",
+                  "inputs":[
+                    {"param": "x", "value": "blue,blue_nir"}
+                  ]
+                }
+              ],
+              "parallel": "true"
+            },
+            {
+              "list": [
+                {
+                  "module": "mapset_merge",
+                  "inputs":[
+                    {"param": "maps", "value": "agg1,agg2"}
+                  ]
+                }
+              ],
+              "parallel": "false"
+            }
+          ]
+        }
+      ],
+      "parallel": "false",
+      "version": "1"
+    }
+  ]
+}
+
+```
