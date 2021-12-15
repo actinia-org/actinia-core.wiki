@@ -128,7 +128,7 @@ Possibility 2:
 * command needs to include a GRASS GIS script or actinia process chain
 * GRASS GIS script (compared to single GRASS GIS commands) is necessary, because also several commands can be a logical single step
 * actinia container is needed instead of plain GRASS GIS container
-  * which / how much functionality of actinia is needed here?
+  * TODO: which / how much functionality of actinia is needed here?
   * User permissions
   * Resource management
   * redis job status
