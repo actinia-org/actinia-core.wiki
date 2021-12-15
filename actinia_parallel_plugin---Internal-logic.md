@@ -14,7 +14,7 @@ Abbreviations:
 #### Certain GRASS GIS Addons
   * Parallelization within GRASS GIS modules in one actinia instance
   * A complete PC is sent to actinia-core
-  * If single modules support it, processing inside is runs in parallel. Module is only finished when all parallel steps are done, then proceeding with next module
+  * If single modules support it, processing inside is run in parallel. Module is only finished when all parallel steps are done, then the PC proceeds with the next module
 #### actinia-algebra
   * https://github.com/mundialis/actinia_core/blob/main/scripts/actinia-algebra
   * Shell script to run multiple jobs in parallel and merge results at the end
