@@ -136,6 +136,11 @@ Possibility 2:
   * ...
 * This command should allow to communicate with actinia the same way as an HTTP request would do
 
+## compute actinia -> actinia-gdi
+* actinia-gdi can be informed about the status of the job via webhook
+
+
+----------------
 
 ```json
 
