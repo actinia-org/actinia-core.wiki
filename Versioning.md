@@ -3,7 +3,7 @@
 ## TODOs by actinia-core MAJOR version change
 
 You have to change the major version number in the actinia URL e.g.
-`'https://actinia.mundialis.de/api/v2` to `'https://actinia.mundialis.de/api/v3`.
+`https://actinia.mundialis.de/api/v2` to `https://actinia.mundialis.de/api/v3`.
 This has to be done in diffenet repositories. Many of these repositiores are are listed in the following.
 
 
