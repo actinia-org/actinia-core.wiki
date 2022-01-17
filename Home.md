@@ -103,6 +103,14 @@ Actinia can also be installed in kubernetes or openshift via a helm chart: https
 - _actinia – API zur Prozessierung von Copernicus-Daten_ (presentation), T. Adams.
    - GeoIT round table, June 2017
 
+## Citing actinia
+
+If you use this software, please cite it properly, depending on the version you use:
+
+- Tawalika, Carmen, Weinmann, Anika, Riembauer, Guido, Metz, Markus, Haas, Julia, Jansen, Marc, Herrera Maldonado, Jorge A., Gebbert, Sören, & Neteler, Markus. (2022). actinia-core (3.0.0). Zenodo. https://doi.org/10.5281/zenodo.5865317
+- Tawalika, Carmen, Weinmann, Anika, Riembauer, Guido, Metz, Markus, Haas, Julia, Jansen, Marc, Gebbert, Sören, & Neteler, Markus. (2021). actinia-core (2.0.0). Zenodo. https://doi.org/10.5281/zenodo.5865265
+- Gebbert, Sören, Tawalika, Carmen, Weinmann, Anika, Riembauer, Guido, Metz, Markus, Jansen, Marc, & Neteler, Markus. (2021). actinia-core (1.0.0). Zenodo. https://doi.org/10.5281/zenodo.5864848
+
 ## Links:
 [1]	https://www.openapis.org/
 
