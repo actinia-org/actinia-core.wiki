@@ -99,9 +99,11 @@ describes,
   * monitors whether steps previously required for a single step have already been successful
   * recognizes a tiling step and executes the steps, which should run spatially parallel, in a parallel loop
     * mapset name must be unique (initially only persistent possible)
-  * TODO: merge always after tiling loop? Or enable more control? (Needs to be defined in PC design)
-    * detects a mapset merge step and merges all mapsets, which were previously spatially tiled.
+  * Merge always after tiling loop (Control in tiling output)
+    * detects a mapset merge step and merges all mapsets, which were previously spatially tiled, when defined in outputs.
+      * Merge all new maps? -> Not in prototype as too many variations can occur
     * delete the merged mapsets
+    * When inputs are multiple previous outputs, the tiling step must finish, merged and a new tiling process must be started (reuse_tiles=true)
 * Can this also work for ephemeral processing?
   * actinia-gdi would have to calculate everything persistently, export anyway and delete the rest.
   * Also in the persistent case the intermediate results have to be deleted
