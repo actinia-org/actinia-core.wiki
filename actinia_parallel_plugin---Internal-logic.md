@@ -173,7 +173,7 @@ Possibility 2:
             {"param": "num_tiles", "value": "10000"}
           ],
           "outputs":[
-            {"param": "output", "value": "ndvi,ndwi"}
+            {"param": "raster", "value": "ndvi,ndwi"}
           ],
           "jobs": [
             {
@@ -234,7 +234,7 @@ Possibility 2:
               {"param": "reuse_tiles", "value": "true"}
             ],
             "outputs":[
-                {"param": "output", "value": "agg1,agg2"}
+                {"param": "raster", "value": "agg1,agg2"}
               ],
             "jobs": [
               {
