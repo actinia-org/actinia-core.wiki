@@ -168,9 +168,10 @@ Possibility 2:
           "inputs":[
             // With this approach, also area size would be possible
             // {"param": "size", "value": "10000"},
-            {"param": "num_tiles", "value": "10000"},
-            // mapset merger automatically done in the end?
-            {"param": "output", "value": "merged"}
+            {"param": "num_tiles", "value": "10000"}
+          ],
+          "outputs":[
+            {"param": "output", "value": "ndvi,ndwi"}
           ],
           "jobs": [
             {
@@ -211,57 +212,74 @@ Possibility 2:
                 }
               ],
               "parallel": "true"
-            },
-            {
-              "list": [
-                {
-                  "module": "mapset.merge",
-                  "inputs":[
-                    {"param": "maps", "value": "ndvi,ndwi"}
-                  ]
-                }
-              ],
-              "parallel": "false"
-            },
-            {
-              "list": [
-                {
-                  "module": "t.aggregate",
-                  "inputs":[
-                    {"param": "x", "value": "red_nir,green_red"}
-                  ]
-                }
-              ],
-              "parallel": "true"
-            },
-            {
-              "list": [
-                {
-                  "module": "t.aggregate",
-                  "inputs":[
-                    {"param": "x", "value": "blue,blue_nir"}
-                  ]
-                }
-              ],
-              "parallel": "true"
-            },
-            {
-              "list": [
-                {
-                  "module": "mapset_merge",
-                  "inputs":[
-                    {"param": "maps", "value": "agg1,agg2"}
-                  ]
-                }
-              ],
-              "parallel": "false"
             }
           ]
         }
       ],
       "parallel": "false",
       "version": "1"
-    }
+    },
+    {
+        "list": [
+          {
+            "module": "actinia_tiling",
+            "comment": "All jobs executed in parallel loop for each tile",
+            "inputs":[
+              // With this approach, also area size would be possible
+              // {"param": "size", "value": "10000"},
+              {"param": "num_tiles", "value": "10000"},
+              // TODO: parameter or flag?
+              {"param": "reuse_tiles", "value": "true"}
+            ],
+            "outputs":[
+                {"param": "output", "value": "agg1,agg2"}
+              ],
+            "jobs": [
+              {
+                "list": [
+                  {
+                    "module": "g.region",
+                    "inputs":[
+                      {"param": "x", "value": "{{ tile_id }}"}
+                    ]
+                  },
+                  {
+                    "module": "r.mask",
+                    "inputs":[
+                      {"param": "x", "value": "y"}
+                    ]
+                  }
+                ],
+                "parallel": "false"
+              },
+              {
+                "list": [
+                  {
+                    "module": "t.aggregate",
+                    "inputs":[
+                      {"param": "x", "value": "red_nir,green_red"}
+                    ]
+                  }
+                ],
+                "parallel": "true"
+              },
+              {
+                "list": [
+                  {
+                    "module": "t.aggregate",
+                    "inputs":[
+                      {"param": "x", "value": "blue,blue_nir"}
+                    ]
+                  }
+                ],
+                "parallel": "true"
+              }
+            ]
+          }
+        ],
+        "parallel": "false",
+        "version": "1"
+      }
   ]
 }
 
