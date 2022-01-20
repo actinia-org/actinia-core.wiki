@@ -2,6 +2,8 @@
 
 ## TODOs by actinia-API MAJOR version change
 
+Update order of scientific authors in CITATION.cff
+
 You have to change the major version number in the actinia URL e.g.
 `https://actinia.mundialis.de/api/v2` to `https://actinia.mundialis.de/api/v3`.
 This has to be done in diffenet repositories. Many of these repositiores are are listed in the following.
