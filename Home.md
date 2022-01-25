@@ -30,9 +30,9 @@ Please see [CONTRIBUTING.md](https://github.com/mundialis/actinia_core/blob/mast
 ## Actinia REST API documentation
 Actinia is fully documented using the OpenAPI standard [1], better known as swagger [2]. The full API documentation is available on the mundialis testing environment here: [API Docs](https://actinia.mundialis.de/api_docs/).
 
-The JSON definition of the API can be accessed [here](https://actinia.mundialis.de/latest/swagger.json).
-A more interactive API documentation generated with Redoc [3] from the OpenAPI definitions can be viewed [here](https://redocly.github.io/redoc/?url=https://actinia.mundialis.de/latest/swagger.json)
-The petstore swagger UI creator [4] can be used to show all available REST API calls and all response models in a convenient way.
+The JSON definition of the API can be accessed [here](https://actinia.mundialis.de/latest/swagger.json).  
+A more interactive API documentation generated with Redoc [3] from the OpenAPI definitions can be viewed [here](https://redocly.github.io/redoc/?url=https://actinia.mundialis.de/latest/swagger.json).  
+Also, the petstore swagger UI creator [4] can be used to show all available REST API calls and all response models in a convenient way.
 
 For the releases and changelog, see https://github.com/mundialis/actinia_core/releases
 
