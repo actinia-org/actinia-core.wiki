@@ -81,8 +81,8 @@ Actinia can also be installed in kubernetes or openshift via a helm chart: https
 2021:
 - _News from actinia_ (presentation), Tawalika, C. FOSS4G 2021, Buenos Aires, Argentina. Online, [video](https://www.youtube.com/watch?v=JopHVkK5Kfo)
 - _A gentle introduction to actinia: geoprocessing in the cloud_ (workshop), Tawalika, C. FOSS4G 2021, Buenos Aires, Argentina. Online, [material](https://mmacata.github.io/actinia-introduction/)
-- _actinia: geoprocessamento nel cloud_ (workshop), Neteler, M., supported by Delucchi, L.
-    - Corsi GEAM e GFOSS 2020-2021, Italy, March 12, 2021, 2:30-6:30 p.m., online, [material](https://apps.mundialis.de/workshops/actinia2021/)
+- _actinia: geoprocessamento nel cloud_ (workshop in italiano), Neteler, M., supported by Delucchi, L.
+    - Corsi GEAM e GFOSS 2020-2021, Italy, March 12, 2021, 2:30-6:30 p.m., online, [material](https://apps.mundialis.de/workshops/actinia2021/), [video](https://www.youtube.com/watch?v=7932Yytnknc)
 
 2020:
 - _Geoprocessing in the cloud with actinia_ (presentation), Neteler, M.
