@@ -1,8 +1,11 @@
 # Versioning
 
-## TODOs by actinia-API MAJOR version change
+## TODOs by actinia-core MAJOR version change
 
 Update order of scientific authors in CITATION.cff
+
+## TODOs by actinia-API MAJOR version change
+
 
 You have to change the major version number in the actinia URL e.g.
 `https://actinia.mundialis.de/api/v2` to `https://actinia.mundialis.de/api/v3`.
