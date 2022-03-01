@@ -112,7 +112,7 @@ Actinia can also be installed in kubernetes or openshift via a helm chart: https
 
 ## Citing actinia
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.5865317.svg)](https://doi.org/10.5281/zenodo.5865317)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.5879231.svg)](https://doi.org/10.5281/zenodo.5879231)
 
 If you use this software, please cite it properly, depending on the version you use:
 
