@@ -120,6 +120,14 @@ If you use this software, please cite it properly, depending on the version you 
 - Tawalika, Carmen, Weinmann, Anika, Riembauer, Guido, Metz, Markus, Haas, Julia, Jansen, Marc, Gebbert, Sören, & Neteler, Markus. (2021). actinia-core (2.0.0). Zenodo. https://doi.org/10.5281/zenodo.5865265
 - Gebbert, Sören, Tawalika, Carmen, Weinmann, Anika, Riembauer, Guido, Metz, Markus, Jansen, Marc, & Neteler, Markus. (2021). actinia-core (1.0.0). Zenodo. https://doi.org/10.5281/zenodo.5864848
 
+## actinia Project Steering Committee (PSC)
+
+The actinia Project Steering Committee (PSC) is the official managing body of actinia and is responsible for setting overall project direction. The committee is drawn from the actinia community and is based on merit and interest. 
+
+- Anika Weinmann ([mundialis](https://www.mundialis.de/en/team-mundialis/))
+- Carmen Tawalika ([mundialis](https://www.mundialis.de/en/team-mundialis/))
+- Markus Neteler ([OSGeo](https://wiki.osgeo.org/wiki/Markus_Neteler); [mundialis](https://www.mundialis.de/en/neteler/))
+
 ## Links:
 [1]	https://www.openapis.org/
 
