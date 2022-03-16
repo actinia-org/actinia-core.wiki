@@ -128,6 +128,8 @@ The actinia Project Steering Committee (PSC) is the official managing body of ac
 - Carmen Tawalika ([mundialis](https://www.mundialis.de/en/team-mundialis/))
 - Markus Neteler ([OSGeo](https://wiki.osgeo.org/wiki/Markus_Neteler); [mundialis](https://www.mundialis.de/en/neteler/))
 
+[Contact us](https://www.mundialis.de/en/contact/)!
+
 ## Links:
 [1]	https://www.openapis.org/
 
