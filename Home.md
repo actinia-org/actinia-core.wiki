@@ -112,6 +112,11 @@ Actinia can also be installed in kubernetes or openshift via a helm chart: https
 
 ## Citing actinia
 
+### Overview article
+
+Neteler, M., Gebbert, S., Tawalika, C., Bettge, A., Benelcadi, H., Löw, F., Adams, T., Paulsen, H. (2019). Actinia: cloud based geoprocessing. In: Proc. of the 2019 conference on Big Data from Space (BiDS’2019) (pp. 41–44). EUR 29660 EN, Publications Office of the European Union 5, Luxembourg: P. Soille, S. Loekken, and S. Albani (Eds.), [http://doi.org/10.5281/zenodo.2631917](http://doi.org/10.5281/zenodo.2631917)
+
+### Software citation
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.5879231.svg)](https://doi.org/10.5281/zenodo.5879231)
 
 If you use this software, please cite it properly, depending on the version you use:
