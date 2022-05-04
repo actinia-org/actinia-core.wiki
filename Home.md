@@ -120,6 +120,10 @@ Neteler, M., Gebbert, S., Tawalika, C., Bettge, A., Benelcadi, H., Löw, F., Ada
 
 actinia at OSGeo: https://www.osgeo.org/projects/actinia/
 
+### actinia server
+
+https://actinia.mundialis.de/
+
 ### Software citation
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.5879231.svg)](https://doi.org/10.5281/zenodo.5879231)
 
