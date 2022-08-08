@@ -63,6 +63,9 @@ Here a short attempt to illustrate some differences:
 
 
 ## Actinia deployment
+
+### Docker
+
 Actinia requires a running redis database, which can be easily deployed together with actinia. For a quick and straightforward deployment, navigate to the `actinia_core/docker` directory and run 
 ```
 docker-compose -f docker-compose.yml build  # you can also specify the desired actinia version in the docker-compose.yml
@@ -74,7 +77,17 @@ docker-compose -f docker-compose.yml up -d
 
 For more information see https://github.com/mundialis/actinia_core/tree/main/docker#readme
 
-Actinia can also be installed in kubernetes or openshift via a helm chart: https://github.com/mundialis/helm-charts/tree/main/charts/actinia
+### helm chart
+
+Actinia can also be installed in kubernetes or openshift via a **helm chart**: https://github.com/mundialis/helm-charts/tree/main/charts/actinia
+
+### pip
+
+Actinia can also be installed with
+
+`pip install actinia-core`
+
+from PyPI at https://pypi.org/project/actinia-core/
 
 ## actinia presentations and workshops
 
