@@ -48,7 +48,7 @@ Some certain modules provide dedicated functionality for actinia itself:
 
 ## Actinia and openEO
 
-Compared to the [OpenEO API](https://openeo.org/documentation/1.0/developers/api/reference.html) actinia targets a broader range of applications as it includes the entire range of GRASS GIS functionality and more which isn't reflected in the openEO API.
+Compared to the [OpenEO API](https://openeo.org/documentation/1.0/developers/api/reference.html) actinia targets a broader range of applications as it includes the entire range of GRASS GIS functionality and more which isn't reflected in the openEO API. The openEO API in turn is generic and not tied to a specific GIS processing software stack. Instead, the openEO API intends to provide a common user interface to various different backends (data processing engines). As a consequence, the openEO API is focussing on earth-observation data and not GIS/RS processing in general, and it does not specify more specialized functionality, even though individual backends are allowed to add more functionality, as long as the interface conforms to openEO specifications.
 
 Here a short attempt to illustrate some differences:
 
@@ -64,6 +64,7 @@ Here a short attempt to illustrate some differences:
       - no research / implementation of multiple proprietary API specifications
       - out-of-the-box usage of multiple backends and various clients
     - benefit for platform operators might be easier error handling for multiple backends / clients although most likely experts of the specific implementations are needed
+    - disadvantage for platform operators is that an additional layer is added on top of the actual data processing engine which makes debugging more difficult
 
 
 
