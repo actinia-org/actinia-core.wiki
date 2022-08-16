@@ -60,6 +60,12 @@ Here a short attempt to illustrate some differences:
 - openeo-grassgis-driver offerings
     - [openEO compliant](https://openeo.mundialis.de/api/v1.0/) functionality for raster, vector, time series processing, and more
     - if the openEO use cases fit and are sufficient (mainly processing and analysis of earth observation data) and if the concept of data cubes fits well to the data to be processed, then using the openEO API would be a better approach because of interchangeability.
+    - benefit for the user is to use a standard
+      - no research / implementation of multiple proprietary API specifications
+      - out-of-the-box usage of multiple backends and various clients
+    - benefit for platform operators might be easier error handling for multiple backends / clients although most likely experts of the specific implementations are needed
+
+
 
 
 ## Actinia deployment
