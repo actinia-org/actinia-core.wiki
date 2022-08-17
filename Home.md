@@ -63,10 +63,10 @@ Here a short attempt to illustrate some differences:
     - benefit for the user is to use a standard
       - no research / implementation of multiple proprietary API specifications
       - out-of-the-box usage of multiple backends and various clients
+      - a generic [openEO python client](https://github.com/Open-EO/openeo-python-client) is available to easily create more complex process graphs
+      - a generic [openEO web editor](https://github.com/Open-EO/openeo-web-editor) is available, providing a graphical user interface to openEO backends
     - benefit for platform operators might be easier error handling for multiple backends / clients although most likely experts of the specific implementations are needed
     - disadvantage for platform operators is that an additional layer is added on top of the actual data processing engine which makes debugging more difficult
-    - a generic [openEO python client](https://github.com/Open-EO/openeo-python-client) is available to easily create more complex process graphs
-    - a generic [openEO web editor](https://github.com/Open-EO/openeo-web-editor) is available, providing a graphical user interface to openEO backends
 
 
 
