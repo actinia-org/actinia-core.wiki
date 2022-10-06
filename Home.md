@@ -104,6 +104,8 @@ from PyPI at https://pypi.org/project/actinia-core/
 
 Answer: While actinia does not send a signal on finished processing, a webhook can be used. See: https://github.com/mundialis/actinia_core/blob/main/scripts/webhook-server
 
+See also the related test: https://github.com/mundialis/actinia_core/blob/main/tests/test_webhook.py
+
 ## actinia presentations and workshops
 
 2021:
