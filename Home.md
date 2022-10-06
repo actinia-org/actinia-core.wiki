@@ -98,6 +98,12 @@ Actinia can also be installed with
 
 from PyPI at https://pypi.org/project/actinia-core/
 
+## Q&A using actinia
+
+### Q: For longer running processes, it would be nice if actinia could send a signal "Done"
+
+Answer: While actinia does not send a signal on finished processing, a webhook can be used. See: https://github.com/mundialis/actinia_core/blob/main/scripts/webhook-server
+
 ## actinia presentations and workshops
 
 2021:
