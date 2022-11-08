@@ -106,6 +106,14 @@ Answer: While actinia does not send a signal on finished processing, a webhook c
 
 See also the related test: https://github.com/mundialis/actinia_core/blob/main/tests/test_webhook.py
 
+### Q: How to manage central, persistent data as superadmin (via API?)
+
+Answer: In general it is not recommended to create the shared data pool via API. By design the persistent DB is not editable via API and often mounted read-only, so that no data loss can occur. There are different options:
+
+- If it is a basic docker on a server deployment, the data storage might be mounted and data edited directly with GRASS GIS
+- If it is a kubernetes deployment or similar, it is possible to create the data pool with a so-called init container, example can be seen [here](https://github.com/mundialis/helm-charts/blob/main/charts/actinia/templates/statefulset.yaml#L25-L44)
+- As mapsets are shared amongst groups, if all users are in the same group, the API can be used to edit the user database.
+
 ## actinia presentations and workshops
 
 2021:
