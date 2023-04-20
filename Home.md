@@ -25,7 +25,7 @@ d) Jupyter Notebook to explore basic API calls: https://github.com/acoiman/actin
 
 ## How to contribute
 
-Please see [CONTRIBUTING.md](https://github.com/mundialis/actinia_core/blob/master/CONTRIBUTING.md)
+Please see [CONTRIBUTING.md](https://github.com/actinia-org/actinia-core/blob/main/CONTRIBUTING.md)
 
 ## Actinia REST API documentation
 Actinia is fully documented using the OpenAPI standard [1], better known as swagger [2]. The full API documentation is available on the mundialis testing environment here: [API Docs](https://actinia.mundialis.de/api_docs/).
@@ -34,15 +34,15 @@ The JSON definition of the API can be accessed [here](https://actinia.mundialis.
 A more interactive API documentation generated with Redoc [3] from the OpenAPI definitions can be viewed [here](https://redocly.github.io/redoc/?url=https://actinia.mundialis.de/latest/swagger.json).  
 Also, the petstore swagger UI creator [4] can be used to show all available REST API calls and all response models in a convenient way.
 
-For the releases and changelog, see https://github.com/mundialis/actinia_core/releases
+For the releases and changelog, see https://github.com/actinia-org/actinia-core/releases
 
 ## Actinia and GRASS GIS Addons
 In general, all GRASS GIS modules and addons (official and self-developed) can be used in actinia. 
 Some certain modules provide dedicated functionality for actinia itself:
 
-- https://github.com/mundialis/ace (Command line client for actinia API, executable from a GRASS GIS session)
-- https://github.com/mundialis/importer (wrapper to import data inside a process chain, see ["Import and Export"](https://actinia.mundialis.de/tutorial/tutorial_process_chain.html) )
-- https://github.com/mundialis/exporter (wrapper to export data inside a process chain, see ["Import and Export"](https://actinia.mundialis.de/tutorial/tutorial_process_chain.html) )
+- https://github.com/actinia-org/ace (Command line client for actinia API, executable from a GRASS GIS session)
+- https://github.com/actinia-org/importer (wrapper to import data inside a process chain, see ["Import and Export"](https://actinia.mundialis.de/tutorial/tutorial_process_chain.html) )
+- https://github.com/actinia-org/exporter (wrapper to export data inside a process chain, see ["Import and Export"](https://actinia.mundialis.de/tutorial/tutorial_process_chain.html) )
 
 
 
@@ -84,11 +84,11 @@ docker-compose -f docker-compose.yml up
 docker-compose -f docker-compose.yml up -d
 ```
 
-For more information see https://github.com/mundialis/actinia_core/tree/main/docker#readme
+For more information see https://github.com/actinia-org/actinia-core/tree/main/docker#readme
 
 ### helm chart
 
-Actinia can also be installed in kubernetes or openshift via a **helm chart**: https://github.com/mundialis/helm-charts/tree/main/charts/actinia
+Actinia can also be installed in kubernetes or openshift via a **helm chart**: https://github.com/actinia-org/helm-charts/tree/main/charts/actinia
 
 ### pip
 
@@ -102,16 +102,16 @@ from PyPI at https://pypi.org/project/actinia-core/
 
 ### Q: For longer running processes, it would be nice if actinia could send a signal "Done"
 
-Answer: While actinia does not send a signal on finished processing, a webhook can be used. See: https://github.com/mundialis/actinia_core/blob/main/scripts/webhook-server
+Answer: While actinia does not send a signal on finished processing, a webhook can be used. See: https://github.com/actinia-org/actinia-core/blob/main/scripts/webhook-server
 
-See also the related test: https://github.com/mundialis/actinia_core/blob/main/tests/test_webhook.py
+See also the related test: https://github.com/actinia-org/actinia-core/blob/main/tests/test_webhook.py
 
 ### Q: How to manage central, persistent data as superadmin (via API?)
 
 Answer: In general it is not recommended to create the shared data pool via API. By design the persistent DB is not editable via API and often mounted read-only, so that no data loss can occur. There are different options:
 
 - If it is a basic docker on a server deployment, the data storage might be mounted and data edited directly with GRASS GIS
-- If it is a kubernetes deployment or similar, it is possible to create the data pool with a so-called init container, example can be seen [here](https://github.com/mundialis/helm-charts/blob/main/charts/actinia/templates/statefulset.yaml#L25-L44)
+- If it is a kubernetes deployment or similar, it is possible to create the data pool with a so-called init container, example can be seen [here](https://github.com/actinia-org/helm-charts/blob/main/charts/actinia/templates/statefulset.yaml#L25-L44)
 - As mapsets are shared amongst groups, if all users are in the same group, the API can be used to edit the user database.
 
 ## actinia presentations and workshops
