@@ -98,6 +98,16 @@ Actinia can also be installed with
 
 from PyPI at https://pypi.org/project/actinia-core/
 
+However, it requires more incl. the installation of a redis server.
+
+For a full installation procedure, see e.g.
+
+https://github.com/OSGeo/OSGeoLive/blob/master/bin/install_actinia.sh
+
+along with the needed configuration file:
+
+https://github.com/OSGeo/OSGeoLive/tree/master/app-conf/actinia
+
 ## Q&A using actinia
 
 ### Q: For longer running processes, it would be nice if actinia could send a signal "Done"
