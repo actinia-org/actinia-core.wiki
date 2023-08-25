@@ -25,4 +25,4 @@ Setting actinia up with Keycloak authentication the locations can be reqested vi
 TOKEN=xxx
 curl -H 'Accept: application/json' -H "Authorization: Bearer ${TOKEN}" ${ACTINIA_BASE_URL}/api/v3/locations | jq
 ```
-A example DEV setup is explained [here](https://github.com/actinia-org/actinia-docker#local-dev-setup-for-actinia-core-with-keycloak).
+An example DEV setup is explained [here](https://github.com/actinia-org/actinia-docker#local-dev-setup-for-actinia-core-with-keycloak).
