@@ -7,4 +7,12 @@ To disable the authentication for the whole actinia API in the actinia configura
 authentication = False
 ```
 
-## OAuth2 configuration
+## OAuth2 / Keycloak configuration
+Actinia can also verify the Keycloak token.
+For this a _KEYCLOAK_ section has to be added to the actinia configuration:
+```
+[KEYCLOAK]
+config_path = /etc/default/keycloak.json
+group_prefix = /actinia-user/
+```
+where the `config_path` is the file to the Keycloak OIDC JSON from the actinia client in Keykloak.
