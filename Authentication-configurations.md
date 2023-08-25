@@ -6,6 +6,10 @@ To disable the authentication for the whole actinia API in the actinia configura
 [API]
 authentication = False
 ```
+Setting actinia up with disabled authentication the locations can be reqested via:
+```
+curl ${ACTINIA_BASE_URL}/api/v3/locations
+```
 
 ## OAuth2 / Keycloak configuration
 Actinia can also verify the Keycloak token.
@@ -16,3 +20,9 @@ config_path = /etc/default/keycloak.json
 group_prefix = /actinia-user/
 ```
 where the `config_path` is the file to the Keycloak OIDC JSON from the actinia client in Keykloak.
+Setting actinia up with Keycloak authentication the locations can be reqested via:
+```
+TOKEN=xxx
+curl -H 'Accept: application/json' -H "Authorization: Bearer ${TOKEN}" ${ACTINIA_BASE_URL}/api/v3/locations | jq
+```
+A example DEV setup is explained [here](https://github.com/actinia-org/actinia-docker#local-dev-setup-for-actinia-core-with-keycloak).
