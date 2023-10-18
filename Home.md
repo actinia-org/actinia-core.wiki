@@ -130,7 +130,7 @@ Answer: In general it is not recommended to create the shared data pool via API.
 - _Neues von actinia_ (presentation), Tawalika, C. FOSSGIS 2023, Berlin, Germany. [Slides](https://mundialis.github.io/fossgis2023/news-from-actinia/index.html) (use Chromium/Chrome browser)
 
 2022:
-- _A gentle introduction to actinia: geoprocessing in the cloud_ (workshop), Tawalika, C., Neteler, M. FOSS4G 2022, Florence, Italy. [Slides](https://mundialis.github.io/actinia-introduction/) (use Chromium/Chrome browser)
+- _A gentle introduction to actinia: geoprocessing in the cloud_ (workshop), Tawalika, C., Neteler, M. FOSS4G 2022, Florence, Italy. [Slides](https://actinia-org.github.io/actinia-core/) (use Chromium/Chrome browser)
 - _News from actinia - let's STAC!_ (presentation), Tawalika, C., Herrera Maldonado, J.A., FOSS4G 2022, Florence, Italy. [Slides](https://mundialis.github.io/foss4g2022/news-from-actinia/index.html) (use Chromium/Chrome browser)
 - _Neues von actinia_ (presentation), Tawalika, C. FOSSGIS 2022, Marburg, Germany. Online. [Slides](https://mundialis.github.io/fossgis2022/news-from-actinia/index.html) (use Chromium/Chrome browser)
 - _STAC und openEO in der Praxis: Integration in actinia_ (presentation), Tawalika, C. FOSSGIS 2022, Marburg, Germany. Online. [Slides](https://mundialis.github.io/fossgis2022/stac-openeo-actinia/index.html) (use Chromium/Chrome browser)
