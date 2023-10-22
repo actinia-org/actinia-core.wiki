@@ -69,8 +69,6 @@ Here a short attempt to illustrate some differences:
     - disadvantage for platform operators is that an additional layer is added on top of the actual data processing engine which makes debugging more difficult
 
 
-
-
 ## Actinia deployment
 
 ### Docker
@@ -128,6 +126,9 @@ Answer: In general it is not recommended to create the shared data pool via API.
 
 2023:
 - _Neues von actinia_ (presentation), Tawalika, C. FOSSGIS 2023, Berlin, Germany. [Slides](https://mundialis.github.io/fossgis2023/news-from-actinia/index.html) (use Chromium/Chrome browser)
+- _Oberflächenklassifikation aus Luft- und Satellitenbildern mit Hilfe von actinia_ (Workshop). FOSSGIS 2023, Berlin, Germany ([abstract](https://pretalx.com/fossgis2023/talk/review/MTUNHWTJDBQYJEZ3CHTQX7V9XHE78MCD) | [Jupyter notebook](https://github.com/mundialis/fossgis2023/blob/main/notebooks/actinia_Klassifikation.ipynb))
+- *Einführung in actinia* (Workshop). FOSSGIS 2023, Berlin, Germany ([Jupyter notebook](https://github.com/mundialis/fossgis2023/blob/main/notebooks/actinia_fossgis.ipynb))
+
 
 2022:
 - _A gentle introduction to actinia: geoprocessing in the cloud_ (workshop), Tawalika, C., Neteler, M. FOSS4G 2022, Florence, Italy. [Slides](https://actinia-org.github.io/actinia-core/) (use Chromium/Chrome browser)
