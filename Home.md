@@ -50,17 +50,17 @@ Some certain modules provide dedicated functionality for actinia itself:
 
 Compared to the [OpenEO API](https://openeo.org/documentation/1.0/developers/api/reference.html) actinia targets a broader range of applications as it includes the entire range of GRASS GIS functionality and more which isn't reflected in the openEO API. The openEO API in turn is generic and not tied to a specific GIS processing software stack. Instead, the openEO API intends to provide a common user interface to various different backends (data processing engines). As a consequence, the openEO API is focussing on earth-observation data and not GIS/RS processing in general, and it does not specify more specialized functionality, even though individual backends are allowed to add more functionality, as long as the interface conforms to openEO specifications.
 
-Here a short attempt to illustrate some differences:
+Here a short illustration of some differences:
 
 - actinia offerings (overview of [actinia API](https://redocly.github.io/redoc/?url=https://actinia.mundialis.de/latest/swagger.json)):
     - in addition to openEO: access to 500+ GRASS GIS modules via [/grass_modules](https://redocly.github.io/redoc/?url=https://actinia.mundialis.de/api/v3/swagger.json#tag/Module-Management/paths/~1grassmodules/get) endpoint:
-        - list of allowed modules for a user: https://actinia.mundialis.de/api/v3/grass_modules (user: `demouser`, password: `gu3st!pa55w0rd`). Possible is [full GRASS GIS command list](https://grass.osgeo.org/grass-stable/manuals/full_index.html) plus some selected addons (Sentinel related and more).
-    - optionally: own process chains based on Python, C, etc. commands
+        - list of allowed modules for a user: https://actinia.mundialis.de/api/v3/grass_modules (user: `demouser`, password: `gu3st!pa55w0rd`). Possible to combine are [full GRASS GIS command list](https://grass.osgeo.org/grass-stable/manuals/full_index.html) plus selected addons (Sentinel related and more).
+    - optionally: user-defined process chains based on Python, C, etc. commands
 
 - openeo-grassgis-driver offerings
     - [openEO compliant](https://openeo.mundialis.de/api/v1.0/) functionality for raster, vector, time series processing, and more
-    - if the openEO use cases fit and are sufficient (mainly processing and analysis of earth observation data) and if the concept of data cubes fits well to the data to be processed, then using the openEO API would be a better approach because of interchangeability.
-    - benefit for the user is to use a standard
+    - if the openEO use cases fit and are sufficient (mainly processing and analysis of earth observation data) and if the concept of data cubes fits well to the data to be processed, then using the openEO API might be a better approach because of interchangeability.
+    - benefit for the user is to use a standard API:
       - no research / implementation of multiple proprietary API specifications
       - out-of-the-box usage of multiple backends and various clients
       - a generic [openEO python client](https://github.com/Open-EO/openeo-python-client) is available to easily create more complex process graphs
