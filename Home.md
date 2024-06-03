@@ -184,6 +184,9 @@ customers are:
 
 ## actinia presentations and workshops
 
+2024:
+- Blumentrath, S., Are Antonsen, Y., Widforss, A., Fossli Gjersø, N., Verpe Engeset, R., and Havstad Winsvold, S. (2024): Implementing National Copernicus services for hydrology and natural hazard monitoring at NVE using Open Source tools Apache Airflow and actinia, EGU General Assembly 2024, Vienna, Austria, 14–19 Apr 2024, EGU24-19421, https://doi.org/10.5194/egusphere-egu24-19421.
+
 2023:
 - Implementing Copernicus services at the (NVE) with Airflow and actinia. Blumentrath, S., FOSS4G Prizren Kosovo 2023. [10.5446/66441](https://doi.org/10.5446/66441) (DOI)
 - _Neues von actinia_ (presentation), Tawalika, C. FOSSGIS 2023, Berlin, Germany. [Slides](https://mundialis.github.io/fossgis2023/news-from-actinia/index.html) (use Chromium/Chrome browser)
