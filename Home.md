@@ -185,6 +185,7 @@ customers are:
 ## actinia presentations and workshops
 
 2023:
+- Implementing Copernicus services at the (NVE) with Airflow and actinia. Blumentrath, S., FOSS4G Prizren Kosovo 2023. [10.5446/66441](https://doi.org/10.5446/66441) (DOI)
 - _Neues von actinia_ (presentation), Tawalika, C. FOSSGIS 2023, Berlin, Germany. [Slides](https://mundialis.github.io/fossgis2023/news-from-actinia/index.html) (use Chromium/Chrome browser)
 - _Oberflächenklassifikation aus Luft- und Satellitenbildern mit Hilfe von actinia_ (Workshop). FOSSGIS 2023, Berlin, Germany ([abstract](https://pretalx.com/fossgis2023/talk/review/MTUNHWTJDBQYJEZ3CHTQX7V9XHE78MCD) | [Jupyter notebook](https://github.com/mundialis/fossgis2023/blob/main/notebooks/actinia_Klassifikation.ipynb))
 - *Einführung in actinia* (Workshop). FOSSGIS 2023, Berlin, Germany ([Jupyter notebook](https://github.com/mundialis/fossgis2023/blob/main/notebooks/actinia_fossgis.ipynb))
