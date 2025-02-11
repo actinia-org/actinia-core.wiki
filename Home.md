@@ -186,6 +186,7 @@ customers are:
 
 2024:
 - Blumentrath, S., Are Antonsen, Y., Widforss, A., Fossli Gjersø, N., Verpe Engeset, R., and Havstad Winsvold, S. (2024): Implementing National Copernicus services for hydrology and natural hazard monitoring at NVE using Open Source tools Apache Airflow and actinia, EGU General Assembly 2024, Vienna, Austria, 14–19 Apr 2024, EGU24-19421, https://doi.org/10.5194/egusphere-egu24-19421.
+- _Oberflächenklassifikation aus Luft- und Satellitenbildern mit Hilfe von actinia_ (Workshop). FOSSGIS 2024, 20-23 March 2024 in Hamburg, Germany ([abstract](https://pretalx.com/fossgis2024/talk/GEXUDM/) | [Jupyter notebook](https://github.com/mundialis/fossgis2024/tree/main/notebooks/))
 
 2023:
 - Implementing Copernicus services at the (NVE) with Airflow and actinia. Blumentrath, S., FOSS4G Prizren Kosovo 2023. [10.5446/66441](https://doi.org/10.5446/66441) (DOI)
