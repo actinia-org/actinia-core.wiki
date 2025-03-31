@@ -106,6 +106,10 @@ along with the needed configuration file:
 
 https://github.com/OSGeo/OSGeoLive/tree/master/app-conf/actinia
 
+### Software Bill Of Materials (SBOM)
+
+We use [sbom-action](https://github.com/anchore/sbom-action) which automatically uploads SBOMs as release assets.
+
 ## Q&A using actinia
 
 ### Q: For longer running processes, it would be nice if actinia could send a signal "Done"
@@ -183,6 +187,9 @@ customers are:
 
 
 ## actinia presentations and workshops
+2025:
+- _Kartierung von Überflutungsgebieten aus Sentinel-1 Radardaten mit Hilfe von actinia_ (Workshop). FOSSGIS 2025, 26-29 March 2025 in
+Münster, Germany ([abstract](https://pretalx.com/fossgis2025/talk/GUUVFZ/) | [Jupyter notebooks](https://github.com/mundialis/fossgis2025/tree/main/kartierung_von_ueberflutungsgebieten_mit_actinia/notebooks))
 
 2024:
 - Blumentrath, S., Are Antonsen, Y., Widforss, A., Fossli Gjersø, N., Verpe Engeset, R., and Havstad Winsvold, S. (2024): Implementing National Copernicus services for hydrology and natural hazard monitoring at NVE using Open Source tools Apache Airflow and actinia, EGU General Assembly 2024, Vienna, Austria, 14–19 Apr 2024, EGU24-19421, https://doi.org/10.5194/egusphere-egu24-19421.
