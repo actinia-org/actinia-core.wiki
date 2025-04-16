@@ -73,7 +73,7 @@ Here a short illustration of some differences:
 
 ### Docker
 
-Actinia requires a running redis database, which can be easily deployed together with actinia. For a quick and straightforward deployment, navigate to the `actinia_core/docker` directory and run 
+Actinia requires a running ~~redis~~ valkey database, which can be easily deployed together with actinia. For a quick and straightforward deployment, navigate to the `actinia_core/docker` directory and run 
 ```
 docker-compose -f docker-compose.yml build  # you can also specify the desired actinia version in the docker-compose.yml
 
@@ -96,7 +96,7 @@ Actinia can also be installed with
 
 from PyPI at https://pypi.org/project/actinia-core/
 
-However, it requires more incl. the installation of a redis server.
+However, it requires more incl. the installation of a ~~redis~~ valkey server.
 
 For a full installation procedure, see e.g.
 
