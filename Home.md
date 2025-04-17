@@ -88,7 +88,7 @@ For more information see https://github.com/actinia-org/actinia-core/tree/main/d
 
 Actinia can also be installed in kubernetes or openshift via a **helm chart**: https://github.com/actinia-org/helm-charts/tree/main/charts/actinia
 
-### pip
+### pip and PyPI (Python Package Index)
 
 Actinia can also be installed with
 
@@ -105,6 +105,8 @@ https://github.com/OSGeo/OSGeoLive/blob/master/bin/install_actinia.sh
 along with the needed configuration file:
 
 https://github.com/OSGeo/OSGeoLive/tree/master/app-conf/actinia
+
+For the actinia plugins on PyPI, see https://pypi.org/search/?q=actinia
 
 ### Software Bill Of Materials (SBOM)
 
