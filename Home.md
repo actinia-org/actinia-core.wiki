@@ -5,9 +5,15 @@ It provides a REST API to e.g. process satellite images, time series of satellit
 
 The REST interface allows to access, manage and manipulate the GRASS GIS database via HTTP GET,PUT,POST and DELETE requests and to process raster, vector and time series data located in a persistent GRASS GIS database. Actinia allows the processing of cloud based data, for example all Landsat 4-8 scenes as well as all Sentinel-2 scenes in an ephemeral databases. The computational results of ephemeral processing are available via object storage as GeoTIFF files.
 
+See also [actinia overview](https://github.com/actinia-org#overview)
+
 ## What does actinia mean?
 
 Actinia is a beautiful sea creature and a genus of sea anemones in the family Actiniidae (see https://en.wikipedia.org/wiki/Actinia). While the sea creature is filtering the sea water, the [actinia geoprocessing platform](https://actinia.mundialis.de/) filters in large data oceans.
+
+## Components of actinia
+
+See [Components of actinia](https://actinia-org.github.io/actinia-introduction/2_concepts/)
 
 ## Tutorials
 
