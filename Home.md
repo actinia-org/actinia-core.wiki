@@ -273,6 +273,7 @@ https://actinia.mundialis.de/
 
 If you use this software, please cite it properly, depending on the version you use:
 
+- Tawalika, C., Weinmann, A., Riembauer, G., Metz, M., Haas, J., Jansen, M., Herrera Maldonado, J. A., Gebbert, S., Neteler, M., Mawad, M., & Pesek, O. (2026). actinia-core (7.0.2). Zenodo. https://doi.org/10.5281/zenodo.5879231
 - Tawalika, Carmen, Weinmann, Anika, Riembauer, Guido, Metz, Markus, Haas, Julia, Jansen, Marc, Herrera Maldonado, Jorge A., Gebbert, Sören, & Neteler, Markus. (2022). actinia-core (3.0.0). Zenodo. https://doi.org/10.5281/zenodo.5865317
 - Tawalika, Carmen, Weinmann, Anika, Riembauer, Guido, Metz, Markus, Haas, Julia, Jansen, Marc, Gebbert, Sören, & Neteler, Markus. (2021). actinia-core (2.0.0). Zenodo. https://doi.org/10.5281/zenodo.5865265
 - Gebbert, Sören, Tawalika, Carmen, Weinmann, Anika, Riembauer, Guido, Metz, Markus, Jansen, Marc, & Neteler, Markus. (2021). actinia-core (1.0.0). Zenodo. https://doi.org/10.5281/zenodo.5864848
