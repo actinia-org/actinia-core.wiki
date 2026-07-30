@@ -9,7 +9,7 @@ Update order of scientific authors in CITATION.cff
 
 You have to change the major version number in the actinia URL e.g.
 `https://actinia.mundialis.de/api/v2` to `https://actinia.mundialis.de/api/v3`.
-This has to be done in diffenet repositories. Many of these repositiores are are listed in the following.
+This has to be done in different repositories. Many of these repositiores are listed in the following.
 
 
 ### [actinia-core](https://github.com/mundialis/actinia_core)
@@ -51,7 +51,7 @@ Does not need to be adjusted here, since `URL_PREFIX` is used.
 
 * [ACE html page](https://github.com/mundialis/ace/blob/master/ace.html#L45)
 * [example in python file](https://github.com/mundialis/ace/blob/master/ace.py#L188)
-* ([the default value for `ACTINIA_VERSION`](https://github.com/mundialis/ace/blob/master/ace.py#L221) can be adjusted but ist not needed)
+* ([the default value for `ACTINIA_VERSION`](https://github.com/mundialis/ace/blob/master/ace.py#L221) can be adjusted but is not needed)
 
 example [PR](https://github.com/mundialis/ace/pull/8)
 

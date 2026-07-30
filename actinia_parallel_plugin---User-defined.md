@@ -1,12 +1,28 @@
-# ideas for a plugin for parallel processing chain organization and execution
-actinia should be able to receive a list of PCs and execute them in parallel, e.g. to perform the same processing chain for different regions, or execute independent PCs at the same time
+# Parallel process chain example
 
-Main part is the `jobs` array. It is an array of objects with each object containing a "normal" process chain with `list`, `version`, optionally `webhooks` and additionally the attribute `parallel`. The value of `parallel` can either be `true` or `false`. The jobs array is read sequentially and will execute jobs in parallel if possible until an object is `"parallel": "false"`. There it waits for the parallel jobs above and proceeds when all of them are finished. 
-If after a non parallel job jobs with `"parallel": "true"` are following, they will be executed in parallel again.
- 
+> This page documents a proposed process chain format for parallel processing in actinia. It is intended as design documentation and may not reflect a stable or publicly available API.
+actinia may support submitting multiple process chains and executing independent jobs in parallel. This can be useful when the same workflow must be applied to different regions or when several independent processing tasks can run at the same time.
 
-Sample process chain list
-```
+
+## Process chain structure
+
+The main element is the `jobs` array. Each object in the array contains a regular actinia process chain with:
+
+- `list`
+- `version`
+- optional `webhooks`
+- `parallel`
+
+The `parallel` attribute determines whether a job can run together with other independent jobs:
+
+- `true` — the job can run in parallel with preceding or following parallel jobs.
+- `false` — actinia waits until all preceding parallel jobs have finished before continuing.
+
+Jobs are evaluated in order. A job with `"parallel": false` acts as a synchronization point: actinia waits for the previous parallel jobs to finish before executing the next step.
+
+## Sample process chain 
+
+```json
 {
     "processing_host": "{{ processing_host }}",
     "processing_platform_name": "{{ processing_platform_name }}",
@@ -65,9 +81,9 @@ Sample process chain list
 }
 ```
 
+## Sample "actinia-gdi" response
 
-Sample "actinia-gdi" response
-```
+```json
 {
 	"actinia_core_jobid": "resource_id-30c4ea6b-599c-45d6-b904-aca852528fd7, resource_id-sfhjpfjds-599c-45d6-b904-dskfsads",
 	"actinia_core_platform": "vm",
@@ -178,7 +194,7 @@ Sample "actinia-gdi" response
 	"time_started": "Wed, 04 Aug 2021 08:08:46 GMT"
 }
 ```
-unsorted further ideas 
-* create new plugin and new endpoint
-* main process chain must be able to communicate with the parallel processes --> use rabbitMQ/redis queue?
-* In the first version the `parallel` parameter is needed for each process chain, later we maybe want to change it to: "If `parallel` is not set the default value `false` is used."
+## Open design considerations
+- Create new plugin and new endpoint
+- Main process chain must be able to communicate with the parallel processes --> use rabbitMQ/redis queue?
+- In the first version the `parallel` parameter is needed for each process chain, later we maybe want to change it to: "If `parallel` is not set the default value `false` is used."
